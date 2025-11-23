@@ -1,0 +1,30 @@
+<Project>
+  <PropertyGroup>
+    <!-- Common properties -->
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    
+    <!-- Output paths -->
+    <OutputPath Condition="'$(Configuration)' == 'Debug'">bin\Debug\</OutputPath>
+    <OutputPath Condition="'$(Configuration)' == 'Release'">bin\Release\</OutputPath>
+    
+    <!-- Reference paths - Set these environment variables or modify paths as needed -->
+    <!-- AmongUsPath: Path to Among Us game directory (e.g., C:\Program Files (x86)\Steam\steamapps\common\Among Us) -->
+    <!-- BepInExPath: Path to BepInEx installation (usually in game directory under BepInEx) -->
+    <!-- Default paths - override with environment variables or MSBuild properties -->
+    <AmongUsPath Condition="'$(AmongUsPath)' == ''">D:\SteamLibrary\steamapps\common\Among Us</AmongUsPath>
+    <BepInExPath Condition="'$(BepInExPath)' == ''">$(AmongUsPath)\BepInEx</BepInExPath>
+    <!-- For IL2CPP games, assemblies are usually in BepInEx\interop, fallback to Among Us_Data\Managed -->
+    <GameManagedPath Condition="'$(GameManagedPath)' == ''">$(BepInExPath)\interop</GameManagedPath>
+    
+    <!-- Reference paths -->
+    <ReferencePath>$(BepInExPath)\core\</ReferencePath>
+    <ReferencePath>$(BepInExPath)\plugins\</ReferencePath>
+    <ReferencePath>$(GameManagedPath)\</ReferencePath>
+  </PropertyGroup>
+</Project>
+

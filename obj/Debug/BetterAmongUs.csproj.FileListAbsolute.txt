@@ -1,0 +1,10 @@
+C:\Users\eolia\Documents\BAU\BetterAmongUs\DumpedWorking\BetterAmongUs\obj\Debug\BetterAmongUs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eolia\Documents\BAU\BetterAmongUs\DumpedWorking\BetterAmongUs\obj\Debug\BetterAmongUs.csproj.CoreCompileInputs.cache
+C:\Users\eolia\Documents\BAU\BetterAmongUs\DumpedWorking\BetterAmongUs\obj\Debug\BetterAmongUs.csproj.AssemblyReference.cache
+C:\Users\eolia\Documents\BAU\BetterAmongUs\DumpedWorking\BetterAmongUs\bin\Debug\BetterAmongUs.deps.json
+C:\Users\eolia\Documents\BAU\BetterAmongUs\DumpedWorking\BetterAmongUs\bin\Debug\BetterAmongUs.dll
+C:\Users\eolia\Documents\BAU\BetterAmongUs\DumpedWorking\BetterAmongUs\bin\Debug\BetterAmongUs.pdb
+C:\Users\eolia\Documents\BAU\BetterAmongUs\DumpedWorking\BetterAmongUs\obj\Debug\BetterAmongUs.dll
+C:\Users\eolia\Documents\BAU\BetterAmongUs\DumpedWorking\BetterAmongUs\obj\Debug\refint\BetterAmongUs.dll
+C:\Users\eolia\Documents\BAU\BetterAmongUs\DumpedWorking\BetterAmongUs\obj\Debug\BetterAmongUs.pdb
+C:\Users\eolia\Documents\BAU\BetterAmongUs\DumpedWorking\BetterAmongUs\obj\Debug\ref\BetterAmongUs.dll
